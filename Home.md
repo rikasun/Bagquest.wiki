@@ -1,4 +1,4 @@
 
 - [schema](Schema)
 
-- [state shape](State shape)
+- [state shape](State Shape)
