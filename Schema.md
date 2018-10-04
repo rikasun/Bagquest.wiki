@@ -20,6 +20,7 @@ column name     | data type | details
 `id `             | integer   | not null, primary key
 `authorId `       | integer   | not null, foreign key, indexed
 `description  `   | string    |
+
 `url  `           | string    | unique
 
 Description can be empty.
