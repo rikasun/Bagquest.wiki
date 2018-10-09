@@ -1,8 +1,8 @@
-Welcome to the pininterest wiki!
-# Pininterest Design Documents
+Welcome to the baginterest wiki!
+# Baginterest Design Documents
 
 
-[Pininterest Live]()
+[Baginterest Live]()
 
 
 - [MVP list](mvp%list)
