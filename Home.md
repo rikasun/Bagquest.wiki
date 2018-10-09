@@ -2,7 +2,7 @@ Welcome to the bagquest wiki!
 # Bagquest Design Documents
 
 
-[Bagquest Live]()
+[Bagquest Live](Herok%Link)
 
 + [MVP list](mvp%list)
 + [Schema](schema)
