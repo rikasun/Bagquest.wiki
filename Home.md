@@ -4,10 +4,10 @@ Welcome to the bagquest wiki!
 
 [Bagquest Live](Herok%Link)
 
-+ [MVP list](mvp%list)
++ [MVP list](mvp20%list)
 + [Schema](schema)
 + [Sample State](sample20%state)
 + [Frontend routes and components](frontend20%routes)
-+ [Backend routes](backend%routes)
++ [Backend routes](backend20%routes)
 
 
