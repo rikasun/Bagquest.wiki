@@ -16,23 +16,23 @@ entities: {
   pins: {
     1: {
       id: 1,
-      description: 'cutest frenchie in the world ',
+      description: 'Nina',
       authorId: 1,
     },
     2: {
       id: 2,
-      title: 'Halloween costume ideas',
+      description: 'Peekaboo',
       authorId: 3,
     }
   },
   boards: {
     1: {
       id: 1,
-      name: 'Pet',
+      name: 'Gabriela Hearst',
     },
     2: {
       id: 2,
-      title: 'Festival',
+      title: 'Fendi',
     }
   },
   userBoard: {
