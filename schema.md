@@ -53,7 +53,7 @@ column name     | data type | details
 
 Jointable: A pin can be on many boards and a board have many pins.
 
-## `following`
+## `follows`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
