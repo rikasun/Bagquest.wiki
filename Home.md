@@ -1,8 +1,8 @@
-Welcome to the baginterest wiki!
-# Baginterest Design Documents
+Welcome to the bagtrist wiki!
+# Bagtrist Design Documents
 
 
-[Baginterest Live]()
+[Bagtrist Live]()
 
 
 - [MVP list](mvp%list)
