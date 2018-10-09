@@ -10,7 +10,7 @@ entities: {
   users: {
     3: {
       id: 3,
-      username: 'Andy',
+      username: 'Bob',
       }
   },
   pins: {
