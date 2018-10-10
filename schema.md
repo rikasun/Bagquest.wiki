@@ -11,16 +11,14 @@ column name     | data type | details
 `password_digest` | string    | not null
 `session_token`   | string    | not null, indexed, unique
 
-`phone_number `   | string    | indexed, unique
-User can either login by email or phone number.
-
 ## `pins`
 
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`author_id `       | integer   | not null, foreign key, indexed
+`author_id `      | integer   | not null, foreign key, indexed
 `description  `   | string    |
+`url  `           | string    |
 
 ## `boards`
 
