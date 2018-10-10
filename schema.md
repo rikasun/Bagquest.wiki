@@ -37,16 +37,12 @@ column name     | data type | details
 `userId  `        | integer   | not null, foreign key, indexed
 `boardId  `       | integer   | not null, foreign key, indexed
 
-Jointable: A user have many boards and a board have many collaborators.
-
 ## `pinBoard`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
 `pinId  `         | integer   | not null, foreign key, indexed
 `boardId  `       | integer   | not null, foreign key, indexed
-
-Jointable: A pin can be on many boards and a board have many pins.
 
 ## `follows`
 column name     | data type | details
