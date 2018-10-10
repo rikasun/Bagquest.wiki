@@ -21,10 +21,8 @@ column name     | data type | details
 `authorId `       | integer   | not null, foreign key, indexed
 `description  `   | string    |
 
-`url  `           | string    | unique
-
-Description can be empty.
-Each Pin links back to the website it was saved from.(You don't need url to create a pin??)
+Description can be null.
+Per Pinterest: Each Pin links back to the website it was saved from. (In fact, url could be null)
 
 ## `boards`
 
