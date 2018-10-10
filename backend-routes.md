@@ -41,7 +41,7 @@
 
 + `PATCH /api/boards/:id` - edit a board
 
-+ `DELETE /api/boards/:id` - remove a board(including al its pins)
++ `DELETE /api/boards/:id` - remove a board(including all its pins)
 
 ### `follows`
 
