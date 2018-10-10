@@ -4,13 +4,14 @@ Bagquest, a Pinterest clone, is a web application that allows users to discover 
 
 
 
-### 1. New account creation, login, and guest/demo login (10/9/2018, 3 days)
+### 1. New account creation, login, guest/demo login, and hosting on Heroku (10/9/2018, 3 days)
 
 + Users can sign up, sign in, log out
 + Users can use a demo login to try the site
 + Users can't use certain features without logging in (seeing/creating pins & boards)
 
-### 2. Hosting on Heroku (10/12/2018, 1 day)
+### 2. User profile (10/12/2018, 1 day)
++ Logged in users can view their profile
 
 ### 3. Pins(bags) and Boards(10/13/2018, 3 days)
 + Logged in users can view a board of pins
