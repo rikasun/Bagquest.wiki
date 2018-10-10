@@ -28,7 +28,7 @@ entities: {
   boards: {
     1: {
       id: 1,
-      name: 'Gabriela Hearst',
+      title: 'Gabriela Hearst',
     },
     2: {
       id: 2,
