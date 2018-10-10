@@ -19,7 +19,7 @@ User can either login by email or phone number.
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`authorId `       | integer   | not null, foreign key, indexed
+`author_id `       | integer   | not null, foreign key, indexed
 `description  `   | string    |
 
 ## `boards`
@@ -34,24 +34,24 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`userId  `        | integer   | not null, foreign key, indexed
-`boardId  `       | integer   | not null, foreign key, indexed
+`user_id  `        | integer   | not null, foreign key, indexed
+`board_id  `       | integer   | not null, foreign key, indexed
 
 ## `pinBoard`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`pinId  `         | integer   | not null, foreign key, indexed
-`boardId  `       | integer   | not null, foreign key, indexed
+`pin_id  `         | integer   | not null, foreign key, indexed
+`board_id  `       | integer   | not null, foreign key, indexed
 
 ## `follows`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
-`followerId `     | integer   | not null, foreign key, indexed
-`followeeId `     | integer   | not null, foreign key, indexed
-`boardId `        | integer   | not null, foreign key, indexed
+`follower_id `     | integer   | not null, foreign key, indexed
+`followee_id `     | integer   | not null, foreign key, indexed
+`board_id `        | integer   | not null, foreign key, indexed
 
-- `followerId` and `followeeId` reference `users`
-- index on `[followerId, followeeId], unique: true`
-- index on `followeeId`
+- `follower_id` and `followee_id` reference `users`
+- index on `[follower_id, followee_id], unique: true`
+- index on `followee_id`
