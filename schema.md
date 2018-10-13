@@ -25,6 +25,7 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id `             | integer   | not null, primary key
+`author_id `      | integer   | not null, foreign key, indexed
 `board_name  `    | string    | not null, indexed
 
 ## `userBoard`
